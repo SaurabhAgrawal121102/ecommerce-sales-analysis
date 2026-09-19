@@ -34,8 +34,6 @@ The analysis focuses on questions such as:
 | Python | Data cleaning, EDA, customer analysis |
 | Pandas | Data manipulation and analysis |
 | NumPy | Numerical analysis |
-| Matplotlib | Data visualization |
-| Seaborn | Statistical visualization |
 | SQL | Business-oriented data analysis |
 | Power BI | Interactive dashboard and visualization |
 | Jupyter Notebook | Analysis environment |
@@ -283,4 +281,4 @@ Aspiring Data Analyst | Python | SQL | Power BI | Excel
 
 GitHub: https://github.com/mdasad-analytics
 
-LinkedIn: https://www.linkedin.com/in/md-asad-20811028/
+LinkedIn: https://www.linkedin.com/in/mdasad-data/
