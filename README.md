@@ -273,12 +273,4 @@ in Power BI Desktop to explore the interactive dashboard.
 
 ---
 
-## 👤 Project Author
 
-**Md Asad**
-
-Aspiring Data Analyst | Python | SQL | Power BI | Excel
-
-GitHub: https://github.com/mdasad-analytics
-
-LinkedIn: https://www.linkedin.com/in/mdasad-data/
